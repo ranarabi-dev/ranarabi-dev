@@ -13,10 +13,12 @@ AI/ML Engineer focused on applied NLP and agentic systems (RAG, LLM tool-use, MC
 - **[youtube-rag](https://github.com/ranarabi-dev/youtube-rag)** — RAG pipelines over YouTube transcripts
 
 ## Tech Stack
-**Languages:** Python
-**ML/DL:** Tensorflow, scikit-learn, Hugging Face Transformers
-**GenAI/Agents:** Langchain, LangGraph, MCP, RAG
-**Tools:** Git, Jupyter
+- **Programming Languages:** Python, SQL
+- **Libraries & Frameworks:** TensorFlow, Keras, Scikit-learn, Pandas, Numpy, LangChain, LangGraph
+- **AI/ML Technologies:** Machine Learning, Deep Learning, NLP, CV, Generative AI, RAG, MCP
+- **Developer Tools & Platforms:** Git, GitHub, VS Code, Google Colab, Jupyter, Hugging Face
+- **Databases:** MySQL, PostgreSQL
+
 
 ## Contact
 [Email](mailto:ranarabi54321@gmail.com)
